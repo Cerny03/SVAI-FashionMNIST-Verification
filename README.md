@@ -43,22 +43,28 @@ On Linux or WSL, install Conda and Git, then run these commands from the V1/ dir
 conda create -n svai-lirpa python=3.11 -y
 conda activate svai-lirpa
 
-# Install PyTorch and the libraries needed by the notebook and verifiers.
+# Install PyTorch and core scientific libraries (batch 1).
 conda install -c conda-forge --strict-channel-priority \
   'pytorch=2.11.*' 'pytorch-cpu=2.11.*' 'torchvision=0.26.*' \
-  numpy matplotlib pandas scipy pyyaml packaging tqdm appdirs \
+  numpy matplotlib pandas scipy pyyaml packaging tqdm appdirs -y
+
+# Install ONNX, notebook and verifier support libraries (batch 2).
+conda install -c conda-forge --strict-channel-priority \
   onnx onnx2pytorch onnxoptimizer onnxruntime onnxscript skl2onnx \
   sortedcontainers termcolor python-graphviz ipykernel jupyter -y
 
-# This α,β-CROWN release imports gurobipy even for the tested BaB setup.
-conda install -c gurobi -c conda-forge gurobi -y
+# Pin Gurobi to a version supported by abcrown 0.8.1 (gurobipy < 13).
+conda install -c gurobi -c conda-forge 'gurobi=12.0.3' -y
 
-# Fetch the pinned verifiers, install remaining packages, and register the kernel.
+# Dependencies declared by abcrown 0.8.1, including test/development tools.
+conda install -c conda-forge --strict-channel-priority \
+  pylint pytest pytest-asyncio pytest-mock pytest-order -y
+
+# Fetch the pinned verification libraries and check the installation.
 bash setup.sh
 ```
 
-setup.sh reads abcrown_commit.txt, clones the official α,β-CROWN repository (including auto_LiRPA) if necessary, and installs these tools without replacing the Conda-managed PyTorch.
-
+setup.sh reads abcrown_commit.txt, clones the official α,β-CROWN repository (including auto_LiRPA) if necessary, installs those tools without replacing Conda-managed PyTorch, installs the packages listed in requirements.txt, runs pip check, and checks the verifier imports.
 Check the environment with:
 
 ```bash
