@@ -1,0 +1,10 @@
+true_class,target_class,pair,epsilon,verified,pairwise_falsified,unknown,actual_target_predictions
+6,0,Shirt -> T-shirt/top,0.02,8,2,0,2
+6,0,Shirt -> T-shirt/top,0.05,5,2,3,2
+6,0,Shirt -> T-shirt/top,0.1,0,7,3,4
+2,4,Pullover -> Coat,0.02,9,1,0,1
+2,4,Pullover -> Coat,0.05,3,6,1,5
+2,4,Pullover -> Coat,0.1,0,7,3,6
+7,9,Sneaker -> Ankle boot,0.02,8,2,0,2
+7,9,Sneaker -> Ankle boot,0.05,4,4,2,4
+7,9,Sneaker -> Ankle boot,0.1,0,9,1,9

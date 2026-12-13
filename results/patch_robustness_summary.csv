@@ -1,0 +1,5 @@
+patch_size,location,verified,falsified,unknown
+4,center,68,30,2
+4,upper_left,58,40,2
+8,center,40,52,8
+8,upper_left,4,88,8

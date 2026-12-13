@@ -1,0 +1,7 @@
+epsilon,ibp_verified,ibp_crown_verified,ibp_crown_alpha_verified,pgd_falsified,unknown,crown_additional,alpha_additional
+0.0,100,100,100,0,0,0,0
+0.01,29,70,70,30,0,41,0
+0.02,4,68,68,31,1,64,0
+0.05,0,30,33,57,10,30,3
+0.1,0,1,3,84,13,1,2
+0.2,0,0,0,99,1,0,0

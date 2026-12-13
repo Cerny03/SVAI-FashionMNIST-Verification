@@ -1,0 +1,15 @@
+alpha-beta-CROWN/
+__pycache__/
+.ipynb_checkpoints/
+# Downloaded datasets
+data/
+
+# Detailed verification logs
+results/bab_logs/
+
+# Local Python environments and cache files
+.venv/
+*.pyc
+
+# Operating system files
+.DS_Store

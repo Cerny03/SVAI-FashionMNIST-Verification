@@ -1,0 +1,25 @@
+sample_id,epsilon,class_name,status,success,elapsed_seconds,domains_visited,timeout_seconds
+34,0.05,Dress,verified,True,2.1013,368,30
+35,0.05,Dress,verified,True,1.6523,258,30
+67,0.05,Shirt,verified,True,1.0314,142,30
+68,0.05,Shirt,verified,True,0.6589,28,30
+69,0.05,Shirt,verified,True,0.4136,14,30
+83,0.05,Bag,verified,True,0.6971,2,30
+84,0.05,Bag,verified,True,0.5453,8,30
+86,0.05,Bag,verified,True,0.415,6,30
+93,0.05,Ankle boot,verified,True,0.682,34,30
+94,0.05,Ankle boot,verified,True,0.9034,44,30
+7,0.1,T-shirt/top,verified,True,5.0336,1738,30
+8,0.1,T-shirt/top,verified,True,0.9443,64,30
+9,0.1,T-shirt/top,verified,True,1.0449,82,30
+14,0.1,Trouser,unknown,False,30.0304,11824,30
+17,0.1,Trouser,verified,True,0.8975,46,30
+18,0.1,Trouser,verified,True,0.4537,2,30
+29,0.1,Pullover,verified,True,18.6208,7994,30
+37,0.1,Dress,unknown,False,30.0337,13188,30
+39,0.1,Dress,verified,True,1.1848,206,30
+88,0.1,Bag,verified,True,0.5185,12,30
+97,0.1,Ankle boot,verified,True,0.9899,172,30
+98,0.1,Ankle boot,verified,True,8.7298,3306,30
+99,0.1,Ankle boot,verified,True,1.3446,124,30
+97,0.2,Ankle boot,unknown,False,30.0197,15090,30

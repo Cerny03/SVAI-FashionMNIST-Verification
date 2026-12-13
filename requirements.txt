@@ -1,0 +1,6 @@
+# Additional pip dependencies for alpha-beta-CROWN.
+# PyTorch and the main dependencies are installed via Conda.
+# The verifier source code is installed by setup.sh.
+
+vnnlib
+onnxsim
